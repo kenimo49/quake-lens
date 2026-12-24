@@ -11,6 +11,8 @@
 Earthquake statistics CLI & MCP server in pure-stdlib Python: Gutenberg-Richter b-value (Aki MLE) and Omori-Utsu aftershock decay (Ogata MLE) from public catalogs (JMA / P2P / USGS).
 
 > 📖 解説記事: [地震予知はなぜ無理で、余震予測はなぜできるのか — 能登の余震130件で実測](https://kenimoto.dev/ja/blog/jishin-yochi-vs-yoshin-yosoku-jissoku/)
+>
+> 実測の結果 (b値・余震の減り方) と MCP での使い方は紹介ページに: [kenimoto.dev/ja/products/quake-lens/](https://kenimoto.dev/ja/products/quake-lens/?utm_source=github&utm_medium=readme&utm_campaign=quake-lens)
 
 ## Status
 
